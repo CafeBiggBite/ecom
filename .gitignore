@@ -1,0 +1,47 @@
+```
+# Dependency directories
+vendor/
+node_modules/
+
+# Laravel specific
+bootstrap/cache/
+storage/framework/cache/data/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/framework/
+storage/logs/
+database/seeds/
+database/factories/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compiled files
+*.php~
+*.js~
+*.css~
+
+# Laravel compiled assets
+public/build/
+public/hot/
+
+# Testing
+.phpunit.result.cache
+```
