@@ -22,6 +22,41 @@ class RestaurantController extends Controller
     }
 
     /**
+     * Search restaurants by name, cuisine, or location.
+     */
+    public function search(Request $request): JsonResponse
+    {
+        $query = Restaurant::where('is_active', true);
+        
+        if ($request->has('q')) {
+            $searchTerm = $request->input('q');
+            $query->where(function($q) use ($searchTerm) {
+                $q->where('name', 'LIKE', "%{$searchTerm}%")
+                  ->orWhere('description', 'LIKE', "%{$searchTerm}%")
+                  ->orWhere('city', 'LIKE', "%{$searchTerm}%");
+            });
+        }
+        
+        if ($request->has('city')) {
+            $query->where('city', $request->input('city'));
+        }
+        
+        if ($request->has('min_rating')) {
+            $query->where('rating', '>=', $request->input('min_rating'));
+        }
+        
+        if ($request->has('max_delivery_fee')) {
+            $query->where('delivery_fee', '<=', $request->input('max_delivery_fee'));
+        }
+        
+        $restaurants = $query->with('categories')
+            ->orderBy('rating', 'desc')
+            ->paginate(20);
+
+        return response()->json($restaurants);
+    }
+
+    /**
      * Store a newly created resource in storage.
      */
     public function store(Request $request): JsonResponse
