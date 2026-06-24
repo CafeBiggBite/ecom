@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Gourmet - Bangladesh's Premium Food Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Global Gourmet</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <div class="location-selector">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="location-text">
+                        <span class="location-label">Delivering to</span>
+                        <span class="location-value">Dhaka, Gulshan-1</span>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-link">Sign In</a>
+                <button class="btn-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover the Best Food in Bangladesh</h1>
+            <p class="hero-subtitle">From authentic Bengali cuisine to international favorites</p>
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for restaurants, groceries, or dishes..." id="search-input">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="all">
+                    <div class="category-icon">🍽️</div>
+                    <span>All</span>
+                </div>
+                <div class="category-card" data-category="bengali">
+                    <div class="category-icon">🍛</div>
+                    <span>Bengali</span>
+                </div>
+                <div class="category-card" data-category="chinese">
+                    <div class="category-icon">🥡</div>
+                    <span>Chinese</span>
+                </div>
+                <div class="category-card" data-category="indian">
+                    <div class="category-icon">🍗</div>
+                    <span>Indian</span>
+                </div>
+                <div class="category-card" data-category="pizza">
+                    <div class="category-icon">🍕</div>
+                    <span>Pizza</span>
+                </div>
+                <div class="category-card" data-category="burger">
+                    <div class="category-icon">🍔</div>
+                    <span>Burger</span>
+                </div>
+                <div class="category-card" data-category="desserts">
+                    <div class="category-icon">🍰</div>
+                    <span>Desserts</span>
+                </div>
+                <div class="category-card" data-category="groceries">
+                    <div class="category-icon">🛒</div>
+                    <span>Groceries</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants -->
+    <section class="restaurants-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Restaurants Near You</h2>
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="fastest">Fastest</button>
+                    <button class="filter-btn" data-filter="rated">Top Rated</button>
+                    <button class="filter-btn" data-filter="offers">Offers</button>
+                </div>
+            </div>
+            <div class="restaurants-grid" id="restaurants-container">
+                <!-- Restaurant cards will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section">
+        <div class="container">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card large">
+                    <div class="offer-content">
+                        <h3>50% OFF</h3>
+                        <p>On your first order</p>
+                        <button class="btn-offer">Order Now</button>
+                    </div>
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400" alt="Food">
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-content">
+                        <h3>Free Delivery</h3>
+                        <p>On orders over ৳500</p>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-content">
+                        <h3>Buy 1 Get 1</h3>
+                        <p>Selected items only</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Enter Your Location</h3>
+                    <p>Find restaurants that deliver to you</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Choose Your Meal</h3>
+                    <p>Browse menus and select your favorites</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Pay Online</h3>
+                    <p>Secure payment with bKash, Nagad, or cards</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Track your order in real-time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Global Gourmet</h3>
+                    <p>Bangladesh's premium food delivery service, bringing you the best local and international cuisine.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +880 1234-567890</li>
+                        <li><i class="fas fa-envelope"></i> support@globalgourmet.bd</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Global Gourmet. All rights reserved.</p>
+                <div class="payment-methods">
+                    <img src="https://img.icons8.com/color/48/bkash.png" alt="bKash">
+                    <img src="https://img.icons8.com/color/48/nagad.png" alt="Nagad">
+                    <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+                    <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
